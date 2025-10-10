@@ -14,7 +14,7 @@
 </p>
 
 ## :sassy_man: About Me
-- :school: I am a `Final Year B.Tech CSE Student` at `IIIT Bhopal`
+- :school: I am a `Final Year B.Tech ECE Student` at `IIIT Bhopal`
 - :technologist: Passionate about leveraging `Machine Learning` and `Data Science` to solve real-world problems
 - :computer: Skilled in `Python`, `ML Algorithms`, and `Data Analysis`
 - :student: Currently exploring `Deep Learning` and `AI-driven applications`
